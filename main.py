@@ -1,4 +1,6 @@
 """Adaptive exact maze shortest-path solver, pure Python 3.13 (make.fun entry).
+Strategy dispatch picks Manhattan, bucket A*, or bidirectional BFS by grid shape.
+Exactness is never traded for speed: every path returned is a shortest path.
 
 Input (per the bounty rules): the only file in MAKEFUN_INPUT_DIR (default
 /input) is <id>.in, holding one or more grid mazes separated by exactly one
