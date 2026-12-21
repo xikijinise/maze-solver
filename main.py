@@ -1,4 +1,4 @@
-"""Fastest Python 3.13 maze shortest-path solver (make.fun bounty entry).
+"""Adaptive exact maze shortest-path solver, pure Python 3.13 (make.fun entry).
 
 Input (per the bounty rules): the only file in MAKEFUN_INPUT_DIR (default
 /input) is <id>.in, holding one or more grid mazes separated by exactly one
@@ -6,7 +6,7 @@ empty line.  Each maze is R lines of C characters from '#', '.', 'S', 'E'
 with no size header.  Answers go to <id>.out in MAKEFUN_OUTPUT_DIR (default
 /output), one integer per maze: the fewest 4-directional moves from S to E,
 or -1 when E is unreachable.  With no .in file present the program falls
-back to stdin/stdout, which is handy for local runs.
+back to stdin/stdout for local runs.
 
 Algorithm, chosen per maze by size and wall density:
 
